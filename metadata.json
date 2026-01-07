@@ -1,0 +1,7 @@
+{
+  "name": "BurnFit by LD",
+  "description": "A simple mobile-friendly AI fitness coach that helps you track calories, scan meals, and get motivational burn suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
